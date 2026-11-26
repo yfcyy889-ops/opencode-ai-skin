@@ -1,0 +1,14 @@
+{
+  "name": "model-girls-desktop-skin",
+  "version": "0.2.2",
+  "private": true,
+  "description": "OpenCode Desktop 聊天右下角的全身角色立绘随模型切换",
+  "exports": {
+    "./gui-experimental": "./dist/gui-experimental.cjs"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "pretest": "node build.mjs",
+    "test": "node --test test/skin.test.cjs"
+  }
+}

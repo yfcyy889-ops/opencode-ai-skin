@@ -1,0 +1,35 @@
+/* These are the 2.3.2 new-session surface and the frame that owns the timeline
+   and composer. Measurements are percentages of the chat pane, even when the
+   window stays wide and a review panel opens. */
+:is(
+  [data-component="new-session"][data-model-girl],
+  [data-slot="session-chat-panel"] > .bg-v2-background-bg-base:has([data-model-girl]),
+  html[data-model-girl-current] [data-slot="session-chat-panel"] > .bg-v2-background-bg-base:has(> [data-slot="session-location-bar"])
+) {
+  --model-girl-rail: clamp(42px, 12%, 148px);
+  --model-girl-inset: clamp(4px, 1%, 14px);
+  isolation: isolate;
+
+  &::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    pointer-events: none;
+    right: var(--model-girl-inset);
+    bottom: clamp(8px, 2%, 18px);
+    width: calc(var(--model-girl-rail) - 2 * var(--model-girl-inset));
+    height: min(37%, 242px);
+    background: var(--model-girl-art) right bottom / contain no-repeat;
+  }
+
+  /* The existing session's timeline and zero-height composer row are flex
+     children. Both stay within the same reading column, away from the art. */
+  &[class~="bg-v2-background-bg-base"]:not([data-component="new-session"]) {
+    padding-right: var(--model-girl-rail);
+  }
+
+  /* The draft's composer and bottom tip are positioned independently. */
+  &[data-component="new-session"] > .absolute.inset-x-0:has([data-slot="new-session-composer"], [data-component="new-session-tip"]) {
+    right: var(--model-girl-rail);
+  }
+}

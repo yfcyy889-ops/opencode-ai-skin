@@ -1,0 +1,294 @@
+{
+  "desktop": "OpenCode Desktop 2.3.2",
+  "skinVersion": "0.2.1",
+  "bundleSha256": "31a7866d58b829336247bf03470c2755a58e0c439148820b878dec4889811c24",
+  "time": "2026-11-26T22:02:07.969Z",
+  "method": "Real desktop composer selection in a temporary empty chat. The GPT catalog entry was local and selection-only. No prompt was sent. capturePage used stayHidden on the portrait rectangle and each accepted raster matched the corresponding portrait more closely than the other three. Capture timings include IPC, screenshot and image comparison.",
+  "measurementUnit": "ms",
+  "projectSources": {
+    "gpt": "F:/.AI娘/.GPT.jpg",
+    "claude": "F:/.AI娘/.CLAUDE.jpg",
+    "deepseek": "F:/.AI娘/.DEEPSEEK.jpg",
+    "gemini": "F:/.AI娘/.GEMINI.jpg"
+  },
+  "observations": [
+    {
+      "step": "real-deepseek",
+      "model": "deepseek-v4.1-flash-free",
+      "provider": "opencode",
+      "imageSha256": "f20065eb21b035d864c4fac101ff1cf8c04338ced72a1d83d1f5825163a76e09",
+      "styleMs": 173.1,
+      "decodedMs": 196.1,
+      "matchingCaptureByMs": 463.9,
+      "captureSha256": "1ed6c6eef7487d208f3eda9e6202b0d5915d2df3eec58adcb1f8ca6c231b89d1",
+      "actualCapturePx": {
+        "width": 174,
+        "height": 363
+      },
+      "captureClassification": [
+        {
+          "family": "deepseek",
+          "error": 1.88
+        },
+        {
+          "family": "gemini",
+          "error": 39.17
+        },
+        {
+          "family": "gpt",
+          "error": 41.33
+        },
+        {
+          "family": "claude",
+          "error": 45.84
+        }
+      ],
+      "documentVisibility": "hidden",
+      "documentHadFocus": false
+    },
+    {
+      "step": "real-deepseek-to-claude",
+      "model": "claude-opus-5-5",
+      "provider": "anthropic",
+      "imageSha256": "77379ec0253affb991343c8db024b5632e9e784a88055ba7171cb120c6a4384f",
+      "styleMs": 334.2,
+      "decodedMs": 640.6,
+      "matchingCaptureByMs": 830.8,
+      "captureSha256": "b2c7261196d0992aaf86f756daea29fd5caba87f0416509d30c999080b6f5f32",
+      "actualCapturePx": {
+        "width": 174,
+        "height": 363
+      },
+      "captureClassification": [
+        {
+          "family": "claude",
+          "error": 1.73
+        },
+        {
+          "family": "gpt",
+          "error": 41.6
+        },
+        {
+          "family": "gemini",
+          "error": 42.03
+        },
+        {
+          "family": "deepseek",
+          "error": 46.45
+        }
+      ],
+      "documentVisibility": "hidden",
+      "documentHadFocus": false
+    },
+    {
+      "step": "fixture-gpt-1",
+      "model": "gpt-visual-fixture",
+      "provider": "portrait-qa",
+      "imageSha256": "27a9369109c449f36b2a21075feed4d0f45405561673d32a4ad1f66151e1a356",
+      "styleMs": 79.6,
+      "decodedMs": 109.7,
+      "matchingCaptureByMs": 201.1,
+      "captureSha256": "57dead8adb8d8d0c06284259ef6dd13cf040b121f1b219627ac9985042a7968b",
+      "actualCapturePx": {
+        "width": 174,
+        "height": 363
+      },
+      "captureClassification": [
+        {
+          "family": "gpt",
+          "error": 2.06
+        },
+        {
+          "family": "gemini",
+          "error": 29.14
+        },
+        {
+          "family": "claude",
+          "error": 40.1
+        },
+        {
+          "family": "deepseek",
+          "error": 40.15
+        }
+      ],
+      "documentVisibility": "hidden",
+      "documentHadFocus": false
+    },
+    {
+      "step": "fixture-gpt-to-real-claude-1",
+      "model": "claude-opus-5-5",
+      "provider": "anthropic",
+      "imageSha256": "77379ec0253affb991343c8db024b5632e9e784a88055ba7171cb120c6a4384f",
+      "styleMs": 36,
+      "decodedMs": 46,
+      "matchingCaptureByMs": 131.5,
+      "captureSha256": "b2c7261196d0992aaf86f756daea29fd5caba87f0416509d30c999080b6f5f32",
+      "actualCapturePx": {
+        "width": 174,
+        "height": 363
+      },
+      "captureClassification": [
+        {
+          "family": "claude",
+          "error": 1.73
+        },
+        {
+          "family": "gpt",
+          "error": 41.6
+        },
+        {
+          "family": "gemini",
+          "error": 42.03
+        },
+        {
+          "family": "deepseek",
+          "error": 46.45
+        }
+      ],
+      "documentVisibility": "hidden",
+      "documentHadFocus": false
+    },
+    {
+      "step": "fixture-gpt-2",
+      "model": "gpt-visual-fixture",
+      "provider": "portrait-qa",
+      "imageSha256": "27a9369109c449f36b2a21075feed4d0f45405561673d32a4ad1f66151e1a356",
+      "styleMs": 16.7,
+      "decodedMs": 26,
+      "matchingCaptureByMs": 67.3,
+      "captureSha256": "57dead8adb8d8d0c06284259ef6dd13cf040b121f1b219627ac9985042a7968b",
+      "actualCapturePx": {
+        "width": 174,
+        "height": 363
+      },
+      "captureClassification": [
+        {
+          "family": "gpt",
+          "error": 2.06
+        },
+        {
+          "family": "gemini",
+          "error": 29.14
+        },
+        {
+          "family": "claude",
+          "error": 40.1
+        },
+        {
+          "family": "deepseek",
+          "error": 40.15
+        }
+      ],
+      "documentVisibility": "hidden",
+      "documentHadFocus": false
+    },
+    {
+      "step": "fixture-gpt-to-real-claude-2",
+      "model": "claude-opus-5-5",
+      "provider": "anthropic",
+      "imageSha256": "77379ec0253affb991343c8db024b5632e9e784a88055ba7171cb120c6a4384f",
+      "styleMs": 15.3,
+      "decodedMs": 23.5,
+      "matchingCaptureByMs": 111.1,
+      "captureSha256": "b2c7261196d0992aaf86f756daea29fd5caba87f0416509d30c999080b6f5f32",
+      "actualCapturePx": {
+        "width": 174,
+        "height": 363
+      },
+      "captureClassification": [
+        {
+          "family": "claude",
+          "error": 1.73
+        },
+        {
+          "family": "gpt",
+          "error": 41.6
+        },
+        {
+          "family": "gemini",
+          "error": 42.03
+        },
+        {
+          "family": "deepseek",
+          "error": 46.45
+        }
+      ],
+      "documentVisibility": "hidden",
+      "documentHadFocus": false
+    },
+    {
+      "step": "fixture-gpt-3",
+      "model": "gpt-visual-fixture",
+      "provider": "portrait-qa",
+      "imageSha256": "27a9369109c449f36b2a21075feed4d0f45405561673d32a4ad1f66151e1a356",
+      "styleMs": 13,
+      "decodedMs": 20.5,
+      "matchingCaptureByMs": 105.4,
+      "captureSha256": "57dead8adb8d8d0c06284259ef6dd13cf040b121f1b219627ac9985042a7968b",
+      "actualCapturePx": {
+        "width": 174,
+        "height": 363
+      },
+      "captureClassification": [
+        {
+          "family": "gpt",
+          "error": 2.06
+        },
+        {
+          "family": "gemini",
+          "error": 29.14
+        },
+        {
+          "family": "claude",
+          "error": 40.1
+        },
+        {
+          "family": "deepseek",
+          "error": 40.15
+        }
+      ],
+      "documentVisibility": "hidden",
+      "documentHadFocus": false
+    },
+    {
+      "step": "fixture-gpt-to-real-claude-3",
+      "model": "claude-opus-5-5",
+      "provider": "anthropic",
+      "imageSha256": "77379ec0253affb991343c8db024b5632e9e784a88055ba7171cb120c6a4384f",
+      "styleMs": 20,
+      "decodedMs": 29.4,
+      "matchingCaptureByMs": 68.9,
+      "captureSha256": "b2c7261196d0992aaf86f756daea29fd5caba87f0416509d30c999080b6f5f32",
+      "actualCapturePx": {
+        "width": 174,
+        "height": 363
+      },
+      "captureClassification": [
+        {
+          "family": "claude",
+          "error": 1.73
+        },
+        {
+          "family": "gpt",
+          "error": 41.6
+        },
+        {
+          "family": "gemini",
+          "error": 42.03
+        },
+        {
+          "family": "deepseek",
+          "error": 46.45
+        }
+      ],
+      "documentVisibility": "hidden",
+      "documentHadFocus": false
+    }
+  ],
+  "cleanup": {
+    "originalChatRestored": true,
+    "originalModel": "claude-opus-5-5",
+    "testChatArchived": true,
+    "testTabClosed": true
+  }
+}
