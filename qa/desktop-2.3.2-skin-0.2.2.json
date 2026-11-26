@@ -1,0 +1,242 @@
+{
+  "desktopVersion": "2.3.2",
+  "skinVersion": "0.2.2",
+  "installedBundleSha256": "5246057e487600c84809d019c22ee616418f3d4ab5a1425c7f17ec9d54a766cc",
+  "completedUTC": "2026-11-26T22:38:09.549337+00:00",
+  "desktopIsolation": "Official OpenCode on a separate, never-selected Windows desktop. Only the portrait rectangle was captured.",
+  "modelSelectionOnly": true,
+  "promptsSent": 0,
+  "gptUsedLocalSelectionFixture": true,
+  "controlModel": "gpt-j-6b",
+  "controlHadNeutralSkin": true,
+  "method": "Time from composer.setModel to the first captured frame that matched the intended image, including decoding, snapshot and classification overhead. The last GPT and Claude snapshots compose the linked image.",
+  "screenshot": "desktop-switch.png",
+  "observations": [
+    {
+      "step": "gpt-1",
+      "provider": "portrait-qa-022",
+      "model": "gpt-visual-fixture",
+      "styleMs": 40.3,
+      "decodeMs": 66,
+      "matchingCaptureByMs": 189.3,
+      "assetSha256": "27a9369109c449f36b2a21075feed4d0f45405561673d32a4ad1f66151e1a356",
+      "captureSha256": "57dead8adb8d8d0c06284259ef6dd13cf040b121f1b219627ac9985042a7968b",
+      "captureSize": {
+        "width": 174,
+        "height": 363
+      },
+      "portraitBoxCSS": [
+        116,
+        242
+      ],
+      "matchedCaptureAttempt": 1,
+      "classification": [
+        {
+          "family": "gpt",
+          "error": 2.06
+        },
+        {
+          "family": "gemini",
+          "error": 29.14
+        },
+        {
+          "family": "claude",
+          "error": 40.1
+        },
+        {
+          "family": "deepseek",
+          "error": 40.15
+        }
+      ]
+    },
+    {
+      "step": "gpt-to-claude-1",
+      "provider": "anthropic",
+      "model": "claude-opus-5-5",
+      "styleMs": 32.5,
+      "decodeMs": 53.2,
+      "matchingCaptureByMs": 120,
+      "assetSha256": "77379ec0253affb991343c8db024b5632e9e784a88055ba7171cb120c6a4384f",
+      "captureSha256": "b2c7261196d0992aaf86f756daea29fd5caba87f0416509d30c999080b6f5f32",
+      "captureSize": {
+        "width": 174,
+        "height": 363
+      },
+      "portraitBoxCSS": [
+        116,
+        242
+      ],
+      "matchedCaptureAttempt": 1,
+      "classification": [
+        {
+          "family": "claude",
+          "error": 1.73
+        },
+        {
+          "family": "gpt",
+          "error": 41.6
+        },
+        {
+          "family": "gemini",
+          "error": 42.03
+        },
+        {
+          "family": "deepseek",
+          "error": 46.45
+        }
+      ]
+    },
+    {
+      "step": "gpt-2",
+      "provider": "portrait-qa-022",
+      "model": "gpt-visual-fixture",
+      "styleMs": 31.8,
+      "decodeMs": 35.5,
+      "matchingCaptureByMs": 104.4,
+      "assetSha256": "27a9369109c449f36b2a21075feed4d0f45405561673d32a4ad1f66151e1a356",
+      "captureSha256": "57dead8adb8d8d0c06284259ef6dd13cf040b121f1b219627ac9985042a7968b",
+      "captureSize": {
+        "width": 174,
+        "height": 363
+      },
+      "portraitBoxCSS": [
+        116,
+        242
+      ],
+      "matchedCaptureAttempt": 1,
+      "classification": [
+        {
+          "family": "gpt",
+          "error": 2.06
+        },
+        {
+          "family": "gemini",
+          "error": 29.14
+        },
+        {
+          "family": "claude",
+          "error": 40.1
+        },
+        {
+          "family": "deepseek",
+          "error": 40.15
+        }
+      ]
+    },
+    {
+      "step": "gpt-to-claude-2",
+      "provider": "anthropic",
+      "model": "claude-opus-5-5",
+      "styleMs": 27.8,
+      "decodeMs": 31.1,
+      "matchingCaptureByMs": 82.1,
+      "assetSha256": "77379ec0253affb991343c8db024b5632e9e784a88055ba7171cb120c6a4384f",
+      "captureSha256": "b2c7261196d0992aaf86f756daea29fd5caba87f0416509d30c999080b6f5f32",
+      "captureSize": {
+        "width": 174,
+        "height": 363
+      },
+      "portraitBoxCSS": [
+        116,
+        242
+      ],
+      "matchedCaptureAttempt": 1,
+      "classification": [
+        {
+          "family": "claude",
+          "error": 1.73
+        },
+        {
+          "family": "gpt",
+          "error": 41.6
+        },
+        {
+          "family": "gemini",
+          "error": 42.03
+        },
+        {
+          "family": "deepseek",
+          "error": 46.45
+        }
+      ]
+    },
+    {
+      "step": "gpt-3",
+      "provider": "portrait-qa-022",
+      "model": "gpt-visual-fixture",
+      "styleMs": 26.3,
+      "decodeMs": 30.2,
+      "matchingCaptureByMs": 91,
+      "assetSha256": "27a9369109c449f36b2a21075feed4d0f45405561673d32a4ad1f66151e1a356",
+      "captureSha256": "57dead8adb8d8d0c06284259ef6dd13cf040b121f1b219627ac9985042a7968b",
+      "captureSize": {
+        "width": 174,
+        "height": 363
+      },
+      "portraitBoxCSS": [
+        116,
+        242
+      ],
+      "matchedCaptureAttempt": 1,
+      "classification": [
+        {
+          "family": "gpt",
+          "error": 2.06
+        },
+        {
+          "family": "gemini",
+          "error": 29.14
+        },
+        {
+          "family": "claude",
+          "error": 40.1
+        },
+        {
+          "family": "deepseek",
+          "error": 40.15
+        }
+      ]
+    },
+    {
+      "step": "gpt-to-claude-3",
+      "provider": "anthropic",
+      "model": "claude-opus-5-5",
+      "styleMs": 26.9,
+      "decodeMs": 29.7,
+      "matchingCaptureByMs": 75.9,
+      "assetSha256": "77379ec0253affb991343c8db024b5632e9e784a88055ba7171cb120c6a4384f",
+      "captureSha256": "b2c7261196d0992aaf86f756daea29fd5caba87f0416509d30c999080b6f5f32",
+      "captureSize": {
+        "width": 174,
+        "height": 363
+      },
+      "portraitBoxCSS": [
+        116,
+        242
+      ],
+      "matchedCaptureAttempt": 1,
+      "classification": [
+        {
+          "family": "claude",
+          "error": 1.73
+        },
+        {
+          "family": "gpt",
+          "error": 41.6
+        },
+        {
+          "family": "gemini",
+          "error": 42.03
+        },
+        {
+          "family": "deepseek",
+          "error": 46.45
+        }
+      ]
+    }
+  ],
+  "sessionRestored": true,
+  "testTabClosed": true,
+  "temporaryChatArchived": true,
+  "testProcessExit": 0
+}
