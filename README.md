@@ -1,59 +1,58 @@
 # OpenCode 桌面版 AI 娘皮肤
 
-在 OpenCode Desktop 2.3.2 的聊天窗口选择模型，右下角的小立绘随之换人。聊天区沿用 OpenCode 的主题底色，输入框和正文在人物左侧结束。立绘按聊天面板宽度缩放，最高 242 个 CSS 像素。同一家族的模型共用一个角色。
+在 OpenCode Desktop 的聊天输入框切换模型，右下角的角色立绘也会随之更换。四个角色对应 GPT、Claude、DeepSeek 和 Gemini，同一家族共用一个角色。立绘会随聊天面板缩放，正文和输入框为角色留出空间，聊天背景沿用当前主题。
 
-| 模型家族 | 指定原图 |
-| --- | --- |
-| GPT（含 o1、o3、o4） | `F:\.AI娘\.GPT.jpg` |
-| Claude | `F:\.AI娘\.CLAUDE.jpg` |
-| DeepSeek | `F:\.AI娘\.DEEPSEEK.jpg` |
-| Gemini | `F:\.AI娘\.GEMINI.jpg` |
+**已在 Windows 上验证 OpenCode Desktop 2.3.2。** 这是第三方桌面 GUI 插件。
 
-四张原画都是 3072 × 5504 的白底全身像。0.2.1 直接从各自原图提取人物、服装与随身配件，等比缩放到透明画布并对齐脚底。随插件加载的四张图在 `assets/portraits/`。
+[下载 v0.2.2 安装包](https://github.com/yfcyy889-ops/opencode-ai-skin/releases/download/v0.2.2/model-girls-desktop-skin-0.2.2.zip) · [版本记录](https://github.com/yfcyy889-ops/opencode-ai-skin/releases)
 
-已有会话使用桌面插件接口提供的模型 ID。尚未发出首条消息的新会话通过模型按钮的显示名识别家族，无法识别的自定义别名会显示 OpenCode 的默认背景。选中其他家族或尚未选定模型时也会恢复默认背景。
+## 实机效果
 
-## 本地使用
+![Windows 上的 OpenCode Desktop 实机裁图，左侧是 GPT 白龙娘，右侧是 Claude 持书少女](./qa/desktop-switch.png)
 
-本机安装位置为 `%USERPROFILE%\.config\opencode\plugins\model-girls-desktop-skin\`。从原来的 OpenCode 桌面快捷方式打开聊天，直接在输入框内切换模型。皮肤的 GUI 开关位于 OpenCode 的「设置 → 扩展 → 插件」。
+上图来自 OpenCode Desktop 2.3.2 切换 GPT → Claude 时截取的聊天区右下角。GPT 使用了仅用于选模的测试条目，测试全程没有发送消息。[实机验证记录](./qa/desktop-2.3.2-skin-0.2.2.json)
 
-项目包含美术资源、插件源码和测试。安装 Node.js 后，在项目目录运行以下命令。测试会先从源码构建插件，再验证本次生成的安装包。
+<details>
+<summary>查看完整聊天区布局（离线预览）</summary>
 
-```powershell
+![离线预览中的 OpenCode 深色聊天界面，Claude 立绘位于正文和输入框右侧](./preview.png)
+
+</details>
+
+## 角色图鉴
+
+| GPT | Claude | DeepSeek | Gemini |
+| :---: | :---: | :---: | :---: |
+| <img src="./assets/portraits/gpt.webp" alt="GPT 立绘" width="108"> | <img src="./assets/portraits/claude.webp" alt="Claude 立绘" width="108"> | <img src="./assets/portraits/deepseek.webp" alt="DeepSeek 立绘" width="108"> | <img src="./assets/portraits/gemini.webp" alt="Gemini 立绘" width="108"> |
+
+四张立绘随安装包附带，可离线显示。未识别的模型、未选模型和不再可用的草稿模型会显示默认聊天背景。
+
+## Windows 安装
+
+1. 下载 `model-girls-desktop-skin-0.2.2.zip`。[v0.2.2 下载页](https://github.com/yfcyy889-ops/opencode-ai-skin/releases/tag/v0.2.2)
+2. 在资源管理器打开 `%USERPROFILE%\.config\opencode\plugins\`。如果还没有 `plugins` 文件夹，先创建它。把 ZIP 内的 `model-girls-desktop-skin` 文件夹解压到这个位置。
+3. 打开 OpenCode Desktop。如果它已在运行，退出后重新打开。在聊天输入框里选择 GPT、Claude、DeepSeek 或 Gemini，就能看到对应的立绘。
+
+解压后的目录结构如下。
+
+```text
+%USERPROFILE%\.config\opencode\plugins\
+└── model-girls-desktop-skin\
+    ├── package.json
+    └── dist\
+        └── gui-experimental.cjs
+```
+
+**关闭皮肤**可在 OpenCode Desktop 的「设置 → 扩展 → 插件」里关闭 `model-girls-desktop-skin`。
+
+**立绘没出现**时，先确认插件已开启、解压目录没有多套一层，并在聊天中试选一个可用的受支持模型。自定义模型别名可能无法识别。插件依赖实验性桌面 GUI 接口，其他系统及桌面版本的兼容性有待验证。[OpenCode GUI 插件文档](https://opencode.ai/docs/build/plugins/gui)
+
+## 从源码构建
+
+安装 Node.js 后，在仓库根目录运行以下命令。`npm test` 会先构建，再验证模型识别、界面行为和产物。
+
+```sh
 npm test
 ```
 
-构建产物是 `dist/gui-experimental.cjs`。四张 WebP 随插件一起打包，可离线显示。安装一个新的本地副本时，将 `package.json` 和 `dist/gui-experimental.cjs` 按项目内相同的相对路径放入用户插件目录中的独立子目录。
-
-桌面端使用实验性 GUI 插件接口。升级 OpenCode 后，应复核已有会话的模型读取接口、新会话的模型按钮和聊天背景容器。[OpenCode GUI 插件文档](https://opencode.ai/docs/build/plugins/gui)
-
-## 0.2.2 发布审核
-
-0.2.2 保留模型显示名中斜杠前的家族名，能识别界面当前语言中的模型不可用提示。GPT-J、GPT-NeoX 和 GPT4All 会回到默认界面。6 项 Node 测试通过。代码与打包脚本使用 LF 换行，便于在 Windows 和其他平台复现同一个产物。
-
-## 2026-11-27 本机验证（0.2.2）
-
-本机已从 0.2.1 更新到 0.2.2。安装目录回读的清单、GUI 入口和构建包均已核对，SHA-256 为 `5246057E487600C84809D019C22EE616418F3D4AB5A1425C7F17EC9D54A766CC`。更新前的两个插件文件已备份。
-
-正式 OpenCode Desktop 2.3.2 在独立的 Windows 桌面上运行，验收期间用户的输入桌面保持原状。临时空聊天使用仅供选模的 GPT 条目和实际可选的 Claude Opus。三次均先截图确认 GPT 白龙娘，再切到 Claude 并对照原画核验截图。以下时间从选中 Claude 起算。
-
-| 次数 | 聊天区引用 Claude 立绘 | 取得并比对正确截图 |
-| --- | --- | --- |
-| 1 | 32.5 毫秒 | 120.0 毫秒 |
-| 2 | 27.8 毫秒 | 82.1 毫秒 |
-| 3 | 26.9 毫秒 | 75.9 毫秒 |
-
-截图计时含解码、截取和比对开销。GPT-J 对照条目正确回退到默认界面，证实桌面已加载新版修复。测试全程未发送聊天消息，结束后恢复了原聊天，关闭并归档了临时聊天，清理了验收插件、临时项目和独立桌面配置。两张最终截图与原有对照图逐像素一致。[实机截图](./qa/desktop-switch.png) · [0.2.2 桌面回执](./qa/desktop-2.3.2-skin-0.2.2.json)
-
-## 2026-11-27 本机验证（0.2.1）
-
-| 环节 | 结果 |
-| --- | --- |
-| 离线 | 4 项 Node 测试通过。后台 Chrome 用同一份 0.2.1 产物检查了四个家族、未知模型回退和宽窄聊天区的留白。[离线布局预览](./preview.png) |
-| 构建 | 0.2.1 产物为 544,116 字节，含四张从指定原图提取的透明立绘。 |
-| 安装回读 | 本机版本为 0.2.1，已安装文件与项目构建文件的 SHA-256 均为 `31A7866D58B829336247BF03470C2755A58E0C439148820B878DEC4889811C24`。 |
-| 正式桌面实测 | OpenCode Desktop 2.3.2 的真实聊天中，后台连续 3 次从 GPT 选模测试条目切到实际可选的 Claude Opus。每次先核对 GPT 实机截图，再切换并比对 Claude 截图。另测了实际可选的 DeepSeek → Claude。用户对新版外观的主观验收待确认。[实机截图](./qa/desktop-switch.png) · [桌面回执](./qa/desktop-2.3.2.json) |
-
-测试时日常模型目录没有 GPT。按用户选择，在临时项目中增加了仅用于选模的 GPT 条目。三次 GPT → Claude 的样式更新时间分别为 36.0、15.3、20.0 毫秒。从选择到取得并比对正确截图分别为 131.5、111.1、68.9 毫秒，含后台截图和图像核验开销。初次直接截图会偶尔读到上一帧，正式回执只记录已与目标原画匹配的画面。测试全程没有发送聊天消息，已恢复原聊天和原模型、关闭测试标签、归档临时空聊天并移除测试目录及验收插件。
-
-0.1.0 使用整幅横图，人物过大且背景干扰阅读。0.2.0 改为右下角立绘。0.2.1 按用户指定改用 `F:\.AI娘` 的原有形象。
+单独构建可运行 `npm run build`，输出为 `dist/gui-experimental.cjs`。
